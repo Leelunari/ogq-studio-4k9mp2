@@ -2,3 +2,8 @@ test/out_*.zip
 tmp-*.png
 *.log
 .DS_Store
+# 생성 중간 산출물 (최종 webp·fixtures만 커밋)
+_build/art/hero_raw.png
+_build/art/hero_green.png
+_build/art/hero_preview.png
+_build/art/samples_grid.png
