@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A6B"/>
+      <stop offset="1" stop-color="#FF5A38"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#g)"/>
+  <ellipse cx="256" cy="392" rx="150" ry="18" fill="#fff" opacity=".18"/>
+  <!-- 곰 -->
+  <g>
+    <circle cx="176" cy="252" r="112" fill="#FFF7F2"/>
+    <circle cx="118" cy="186" r="34" fill="#FFF7F2"/>
+    <circle cx="234" cy="186" r="34" fill="#FFF7F2"/>
+    <circle cx="118" cy="186" r="14" fill="#FFD3C2"/>
+    <circle cx="234" cy="186" r="14" fill="#FFD3C2"/>
+    <ellipse cx="132" cy="282" rx="24" ry="15" fill="#FFA98F" opacity=".8"/>
+    <ellipse cx="220" cy="282" rx="24" ry="15" fill="#FFA98F" opacity=".8"/>
+    <circle cx="146" cy="238" r="11" fill="#4A342B"/>
+    <circle cx="206" cy="238" r="11" fill="#4A342B"/>
+    <ellipse cx="176" cy="272" rx="13" ry="9" fill="#4A342B"/>
+    <path d="M156 300 q20 20 40 0" fill="none" stroke="#4A342B" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- 반짝이 -->
+  <g stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".9">
+    <path d="M372 168 l0 -44 M350 146 l44 0"/>
+  </g>
+  <!-- 작은 하트 -->
+  <path d="M356 352c-26-24-62-4-62 24 0 26 34 46 62 68 28-22 62-42 62-68 0-28-36-48-62-24z" fill="#FFFFFF" opacity=".92"/>
+</svg>

@@ -1,0 +1,4 @@
+test/out_*.zip
+tmp-*.png
+*.log
+.DS_Store
