@@ -235,7 +235,7 @@
     var L = [];
     L.push('🎨 OGQ 이모티콘 · 기준 캐릭터 프롬프트');
     L.push('');
-    L.push('손그림 이모티콘 세트에 쓸 기준 캐릭터 한 마리를 그려 주세요.');
+    L.push('네이버 OGQ 마켓(블로그·리뷰용 스티커)에 올릴 손그림 이모티콘 세트의 기준 캐릭터 한 마리를 그려 주세요.');
     L.push('');
     L.push('[캐릭터] ' + k.label + ' — ' + k.detail);
     L.push('[그림체] ' + s.label + ' — ' + s.detail);
@@ -243,14 +243,18 @@
     L.push('[컬러] ' + c.label + ' — ' + c.detail);
     L.push('[용도] ' + u.label + ' — ' + u.detail);
     L.push('');
+    L.push('[OGQ 인기 차트에서 통하는 방식]');
+    L.push('1. 2등신 비율 — 머리와 몸이 거의 같은 크기, 팔다리는 짧고 통통하게. 볼과 몸이 살짝 찌그러진 비대칭 실루엣으로 그려 주세요. 기계적으로 완벽한 좌우 대칭은 피하세요.');
+    L.push('2. 색은 2~3가지 톤온톤 팔레트로 제한하고, 다크브라운(#3A2E28) 굵은 손그림 외곽선을 넣어 주세요. 작은 썸네일에서도 형태가 또렷하게 읽혀야 해요.');
+    L.push('3. 캐릭터를 프레임에 크게 — 사방 여백을 5% 이내로 줄여 주세요. (나중에 740×640 스티커에 꽉 차게 자를 예정)');
+    L.push('4. 얼굴은 점 눈·작은 입·볼터치 정도로 단순하게. 과한 디테일·복잡한 무늬·그림자는 넣지 마세요.');
+    L.push('');
     L.push('[꼭 지켜 주세요]');
-    L.push('1. 매끈한 3D·광택·그라데이션·에어브러시 느낌은 쓰지 마세요. 손그림 브러시 질감과 살짝 거친 선을 남겨 주세요.');
-    L.push('2. 배경은 완전한 흰색(#FFFFFF)만. 그림자·바닥·프레임·워터마크·글자는 넣지 마세요.');
-    L.push('3. 정면을 바라보는 단순한 비율 — 머리는 크게, 몸과 팔다리는 짧고 통통하게. 좌우 대칭에 가깝게 그려 주세요.');
-    L.push('4. 얼굴은 점 눈·작은 입·볼터치 정도로 단순하게. 과한 디테일과 복잡한 무늬는 넣지 마세요.');
-    L.push('5. 캐릭터를 화면 가운데에 크게, 사방 여백은 조금씩만 남겨 주세요.');
-    L.push('6. 나중에 같은 캐릭터로 24가지 포즈를 이어 그릴 수 있게, 특징이 분명한 기준 도안으로 그려 주세요.');
-    L.push('7. 정사각형 1024×1024 이상, 선명한 PNG.');
+    L.push('· 매끈한 3D·플라스틱 광택·매끈한 그라데이션·에어브러시 느낌은 쓰지 마세요. 손그림 브러시 질감과 살짝 거친 선을 남겨 주세요.');
+    L.push('· 배경은 완전한 흰색(#FFFFFF)만. 바닥 그림자·프레임·워터마크·글자는 넣지 마세요.');
+    L.push('· 다크모드에서도 보이도록 흰 키라인(테두리)을 넣을 수 있게, 실루엣은 단순하게 그려 주세요.');
+    L.push('· 나중에 같은 캐릭터로 24가지 포즈를 이어 그릴 수 있게, 특징이 분명한 기준 도안으로 그려 주세요.');
+    L.push('· 정사각형 1024×1024 이상, 선명한 PNG.');
     L.push('');
     L.push('※ 마음에 드는 결과가 나오면 그 이미지를 기준 캐릭터로 저장해 두고, 포즈를 뽑을 때 함께 첨부해 주세요.');
     return L.join('\n');
@@ -359,13 +363,13 @@
       L.push('[지킬 것]');
       L.push('· 캐릭터 없이 장식만 그려 주세요.');
       L.push('· 배경은 완전한 흰색(#FFFFFF). 그림자·바닥·프레임 없음.');
-      L.push('· 가로로 길게, 화면 가운데에 놓이게 그려 주세요.');
+      L.push('· 가로로 길게, 화면 가운데에 꽉 차게 그려 주세요. 손그림 굵은 외곽선 유지.');
       if (phrase) {
         L.push('· 손글씨 문구 "' + phrase + '" 는 장식과 겹치지 않게 ' + (pos === 'top' ? '위쪽' : '아래쪽') + '에 손글씨 느낌으로.');
       } else {
         L.push('· 글자·숫자는 넣지 마세요.');
       }
-      L.push('· 3D·광택·과한 디테일 금지. 정사각형 1024×1024 이상.');
+      L.push('· 3D·광택·기계적 대칭 금지. 정사각형 1024×1024 이상.');
       return L.join('\n');
     }
 
@@ -378,9 +382,10 @@
     }
     L.push('');
     L.push('[지킬 것]');
-    L.push('· 그림체·색·비율은 첨부한 기준 이미지와 똑같이. 캐릭터가 달라 보이면 다시 그려 주세요.');
+    L.push('· 그림체·색·비율은 첨부한 기준 이미지와 똑같이(2등신 찌글말랑 · 2~3색 톤온톤 · 다크브라운 굵은 외곽선). 캐릭터가 달라 보이면 다시 그려 주세요.');
     L.push('· 배경은 완전한 흰색(#FFFFFF). 그림자·바닥·프레임 없음.');
-    L.push('· 3D·광택·과한 디테일 금지. 손그림 질감 유지.');
+    L.push('· 플라스틱 광택·3D·기계적인 좌우 대칭은 금지. 손그림 브러시 질감 유지.');
+    L.push('· 캐릭터를 프레임에 크게, 여백은 사방 5% 이내.');
     L.push(phrase ? '· 글자는 위에 적은 손글씨 문구만. 다른 텍스트·워터마크 금지.' : '· 글자·숫자·워터마크는 넣지 마세요.');
     L.push('· 정사각형 1024×1024 이상, 선명한 PNG.');
     return L.join('\n');
@@ -414,6 +419,21 @@
       card.appendChild(head);
       card.appendChild(el('p', { text: p.desc }));
       if (p.cat === 'deco') card.appendChild(el('div', { class: 'deco-note', text: '🖇 캐릭터 없이 장식만 그리는 장면이에요.' }));
+      if (p.chips && p.chips.length) {
+        var row = el('div', { class: 'pchips' });
+        row.appendChild(el('span', { class: 'pchips-lb', text: '추천 문구' }));
+        p.chips.forEach(function (t) {
+          row.appendChild(el('button', {
+            class: 'pchip', type: 'button', text: t,
+            onclick: function () {
+              $('#pose-phrase').value = t;
+              LS.set(PHRASE_KEY, { text: t, pos: poseState.pos });
+              toast('"' + t + '" 문구를 넣었어요 — 복사하면 함께 들어가요', 'ok');
+            }
+          }));
+        });
+        card.appendChild(row);
+      }
       card.appendChild(el('button', {
         class: 'btn-copy', type: 'button', 'data-no': String(p.no),
         onclick: function () { copyWithToast(buildPosePrompt(p), pad2(p.no) + ' ' + p.name + ' 프롬프트를 복사했어요 ✓'); }
@@ -456,16 +476,17 @@
      ===================================================================== */
   var ORG_KEY = 'ogq.org.v1';
   var PROMPT_KEY = 'ogq.cutphrase.v1';
-  var org = { cuts: [], main: 0, dark: false, keyline: true, removeBg: true, busy: false };
+  var org = { cuts: [], main: 0, dark: false, keyline: true, removeBg: true, margin: true, busy: false };
   (function initOrgPrefs() {
     var v = LS.get(ORG_KEY, null);
     if (v) {
       org.dark = !!v.dark;
       org.keyline = v.keyline !== false;
       org.removeBg = v.removeBg !== false;
+      org.margin = v.margin !== false;
     }
   })();
-  function saveOrgPrefs() { LS.set(ORG_KEY, { dark: org.dark, keyline: org.keyline, removeBg: org.removeBg }); }
+  function saveOrgPrefs() { LS.set(ORG_KEY, { dark: org.dark, keyline: org.keyline, removeBg: org.removeBg, margin: org.margin }); }
 
   var FONT_STACK = {
     round: "'Apple SD Gothic Neo','SF Pro Rounded',-apple-system,'Malgun Gothic',sans-serif",
@@ -534,24 +555,36 @@
     }
   }
 
-  function contentBox(ctx, w, h) {
+  function contentBoxes(ctx, w, h) {
     var d = ctx.getImageData(0, 0, w, h).data;
-    var minX = w, minY = h, maxX = -1, maxY = -1;
+    var ax0 = w, ay0 = h, ax1 = -1, ay1 = -1;
+    var vx0 = w, vy0 = h, vx1 = -1, vy1 = -1;
     for (var y = 0; y < h; y++) {
       var row = y * w * 4;
       for (var x = 0; x < w; x++) {
-        if (d[row + x * 4 + 3] > 12) {
-          if (x < minX) minX = x;
-          if (x > maxX) maxX = x;
-          if (y < minY) minY = y;
-          if (y > maxY) maxY = y;
+        var p = row + x * 4;
+        if (d[p + 3] <= 12) continue;
+        if (x < ax0) ax0 = x;
+        if (x > ax1) ax1 = x;
+        if (y < ay0) ay0 = y;
+        if (y > ay1) ay1 = y;
+        var mn = Math.min(d[p], d[p + 1], d[p + 2]);
+        if (mn < 244) {
+          if (x < vx0) vx0 = x;
+          if (x > vx1) vx1 = x;
+          if (y < vy0) vy0 = y;
+          if (y > vy1) vy1 = y;
         }
       }
     }
-    if (maxX < 0) return { x: 0, y: 0, w: w, h: h };
-    var x0 = Math.max(0, minX - 2), y0 = Math.max(0, minY - 2);
-    var x1 = Math.min(w - 1, maxX + 2), y1 = Math.min(h - 1, maxY + 2);
-    return { x: x0, y: y0, w: x1 - x0 + 1, h: y1 - y0 + 1 };
+    function box(x0, y0, x1, y1, clampTo) {
+      if (x1 < 0 || y1 < 0) return { x: 0, y: 0, w: clampTo[0], h: clampTo[1] };
+      var bx0 = Math.max(0, x0 - 2), by0 = Math.max(0, y0 - 2);
+      var bx1 = Math.min(clampTo[0] - 1, x1 + 2), by1 = Math.min(clampTo[1] - 1, y1 + 2);
+      return { x: bx0, y: by0, w: bx1 - bx0 + 1, h: by1 - by0 + 1 };
+    }
+    var full = [w, h];
+    return { a: box(ax0, ay0, ax1, ay1, full), v: box(vx0, vy0, vx1, vy1, full) };
   }
 
   function processCut(cut) {
@@ -575,7 +608,9 @@
           } catch (e) { /* 같은 출처가 아니면 픽셀 접근이 막힐 수 있음 */ }
         }
         cut.proc = c;
-        cut.pbox = contentBox(ctx, w, h);
+        var boxes = contentBoxes(ctx, w, h);
+        cut.pbox = boxes.a;
+        cut.tbox = boxes.v;
         resolve(cut);
       });
     });
@@ -626,9 +661,12 @@
   function drawComposition(ctx, W, H, cut, opts) {
     var proc = cut.proc;
     if (!proc) return;
-    var box = cut.pbox || { x: 0, y: 0, w: proc.width, h: proc.height };
+    var tighten = opts.margin !== undefined ? opts.margin : org.margin;
+    var box = (tighten && cut.tbox) ? cut.tbox : (cut.pbox || { x: 0, y: 0, w: proc.width, h: proc.height });
     var ph = (opts.phrase && cut.phrase && (cut.phrase.text || '').trim()) ? cut.phrase : null;
-    var pad = Math.round(Math.min(W, H) * 0.05);
+    var kR = Math.max(1.2, Math.min(W, H) * 0.0125);
+    var pad = Math.round(Math.min(W, H) * (tighten ? 0.012 : 0.06));
+    if (tighten) pad = Math.max(pad, Math.ceil(kR) + 2);
     var top = pad, bottom = H - pad;
     var fontPx = ph ? Math.max(8, Math.round(W * (ph.size / 100))) : 0;
     var band = ph ? Math.round(fontPx * 1.3 + Math.min(W, H) * 0.035) : 0;
@@ -646,7 +684,7 @@
     actx.drawImage(proc, box.x, box.y, box.w, box.h, dx, dy, dw, dh);
 
     if (opts.keyline) {
-      var r = Math.max(1.2, Math.min(W, H) * 0.0125);
+      var r = kR;
       var sil = document.createElement('canvas');
       sil.width = W; sil.height = H;
       var sctx = sil.getContext('2d');
@@ -730,6 +768,7 @@
     $('#seg-dark').setAttribute('aria-pressed', org.dark ? 'true' : 'false');
     $('#tg-keyline').setAttribute('aria-pressed', org.keyline ? 'true' : 'false');
     $('#tg-bg').setAttribute('aria-pressed', org.removeBg ? 'true' : 'false');
+    $('#tg-margin').setAttribute('aria-pressed', org.margin ? 'true' : 'false');
     $('#panel-organizer').classList.toggle('dark', org.dark);
     $('#btn-reselect').disabled = n === 0;
     $('#btn-clear').disabled = n === 0;
@@ -1093,6 +1132,13 @@
     updateOrgBars();
     repaintAll();
     toast(org.keyline ? '키라인(흰 테두리)을 켰어요' : '키라인을 껐어요');
+  });
+  $('#tg-margin').addEventListener('click', function () {
+    org.margin = !org.margin;
+    saveOrgPrefs();
+    updateOrgBars();
+    repaintAll();
+    toast(org.margin ? '여백을 줄여 캐릭터를 최대한 크게 맞췄어요' : '여백을 넉넉하게 되돌렸어요');
   });
   var bgBusy = false;
   $('#tg-bg').addEventListener('click', function () {
